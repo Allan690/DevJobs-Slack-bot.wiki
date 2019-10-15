@@ -9,6 +9,7 @@ Our format is:
 `[optional footer]`
 
 Example:
+
 `fix: correct minor typos in code`
 
 `- see the issue for details on the typos fixed`
